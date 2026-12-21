@@ -1,0 +1,16 @@
+{
+  "category": "ksdd_fold0",
+  "method": "nearest",
+  "extractor": "dino",
+  "shots": 1,
+  "seed": 43,
+  "size": 112,
+  "rank": null,
+  "support": [
+    "ksdd_fold0/train/good/kos24_Part5.jpg"
+  ],
+  "test_images": 135,
+  "image_auroc": 0.932573599240266,
+  "pixel_auroc": 0.8915900158785185,
+  "aupro_0_3": 0.5645799622147041
+}

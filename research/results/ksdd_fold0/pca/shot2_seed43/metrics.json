@@ -1,0 +1,17 @@
+{
+  "category": "ksdd_fold0",
+  "method": "pca",
+  "extractor": "statistics",
+  "shots": 2,
+  "seed": 43,
+  "size": 112,
+  "rank": 3,
+  "support": [
+    "ksdd_fold0/train/good/kos33_Part3.jpg",
+    "ksdd_fold0/train/good/kos24_Part4.jpg"
+  ],
+  "test_images": 135,
+  "image_auroc": 0.849002849002849,
+  "pixel_auroc": 0.8471422685855856,
+  "aupro_0_3": 0.4949306595735754
+}

@@ -1,0 +1,19 @@
+{
+  "category": "ksdd_fold0",
+  "method": "pca",
+  "extractor": "dino",
+  "shots": 4,
+  "seed": 17,
+  "size": 112,
+  "rank": 16,
+  "support": [
+    "ksdd_fold0/train/good/kos36_Part0.jpg",
+    "ksdd_fold0/train/good/kos05_Part3.jpg",
+    "ksdd_fold0/train/good/kos07_Part3.jpg",
+    "ksdd_fold0/train/good/kos42_Part5.jpg"
+  ],
+  "test_images": 135,
+  "image_auroc": 0.9520417853751186,
+  "pixel_auroc": 0.9432227344953222,
+  "aupro_0_3": 0.6857762328106408
+}

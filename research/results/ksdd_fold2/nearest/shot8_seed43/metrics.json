@@ -1,0 +1,23 @@
+{
+  "category": "ksdd_fold2",
+  "method": "nearest",
+  "extractor": "statistics",
+  "shots": 8,
+  "seed": 43,
+  "size": 112,
+  "rank": null,
+  "support": [
+    "ksdd_fold2/train/good/kos15_Part1.jpg",
+    "ksdd_fold2/train/good/kos27_Part5.jpg",
+    "ksdd_fold2/train/good/kos22_Part2.jpg",
+    "ksdd_fold2/train/good/kos42_Part5.jpg",
+    "ksdd_fold2/train/good/kos32_Part4.jpg",
+    "ksdd_fold2/train/good/kos01_Part4.jpg",
+    "ksdd_fold2/train/good/kos30_Part2.jpg",
+    "ksdd_fold2/train/good/kos02_Part3.jpg"
+  ],
+  "test_images": 128,
+  "image_auroc": 0.6484375,
+  "pixel_auroc": 0.8261350092732958,
+  "aupro_0_3": 0.30992247564209624
+}

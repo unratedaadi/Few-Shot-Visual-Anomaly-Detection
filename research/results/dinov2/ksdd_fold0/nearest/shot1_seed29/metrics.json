@@ -1,0 +1,16 @@
+{
+  "category": "ksdd_fold0",
+  "method": "nearest",
+  "extractor": "dino",
+  "shots": 1,
+  "seed": 29,
+  "size": 112,
+  "rank": null,
+  "support": [
+    "ksdd_fold0/train/good/kos48_Part6.jpg"
+  ],
+  "test_images": 135,
+  "image_auroc": 0.7891737891737892,
+  "pixel_auroc": 0.8586270125192712,
+  "aupro_0_3": 0.4623139292760703
+}
